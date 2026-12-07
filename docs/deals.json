@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:10+08:00",
+  "updated_at": "2026-12-07T14:46+08:00",
   "deals": [
     {
       "id": "ec60f1157198",
@@ -16,6 +16,20 @@
       "last_seen": "2026-12-04"
     },
     {
+      "id": "74b746d452b1",
+      "category": "机票",
+      "merchant": "AirAsia",
+      "title": "AirAsia 25周年庆全航线机票七五折优惠",
+      "offer": "全航线机票25%折扣",
+      "conditions": "需在2026年12月8日前预订",
+      "valid_until": "2026-12-08",
+      "travel_period": "2027-01-11 至 2027-10-23",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeHBPYTI3WVZNUF9jc1N2MkZ3TXZldk9Qa1luYXh0MjBYamt5UG5DUW9DcXhpVmRJQ1B1QjN0aXdWOGZYb29INEsxREFNWDRXWWozUGlFdUo0bEJNUW5hZGRfOW5xTWFsU1p4RVM1Uy16MmxpWE1XcUpoMDJSbERlbEZxRm4xc3NhR0E?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "fe867b638bcf",
       "category": "酒店旅游",
       "merchant": "ALL Accor",
@@ -30,6 +44,20 @@
       "last_seen": "2026-11-04"
     },
     {
+      "id": "c201bf49c287",
+      "category": "机票",
+      "merchant": "Lufthansa",
+      "title": "韩亚航空会员可免费匹配汉莎航空会籍",
+      "offer": "免费会籍匹配",
+      "conditions": "仅限韩亚航空俱乐部会员",
+      "valid_until": "2026-12-16",
+      "travel_period": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV1FBU0ZQOWFGZTFCTkYxSVdSN2dmbURMWnBpUEI2QkV4bFlpUzVSUDROQWJZejgyNHZ0aDB6NzR1V1ViSEY3MTRaYUpINzF5SWJ0N0dpYm15ZVZHcXplaGpfaUNNdndISDJBdjVpdmd5dkVYOFN1OEFvb18tSWpkTzZYRW1DRGdWTHJCYkt0ZDhPaGNGdVYtZHlMVTZyRExjLWptN0hkVHotbWpPd1l0R0dsU2M4MTU2MVF2NzZhcw?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "072b53ff1802",
       "category": "酒店旅游",
       "merchant": "IHG",
@@ -42,48 +70,6 @@
       "link_checked": true,
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-07"
-    },
-    {
-      "id": "d4103f645813",
-      "category": "家私",
-      "merchant": "Taobao",
-      "title": "淘宝双十一大促免运费及优惠券",
-      "offer": "无门槛免运费及最高50%折扣优惠券",
-      "conditions": "马来西亚用户适用",
-      "valid_until": null,
-      "travel_period": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGT3pVYW1QZlRucEZpSDEtV2hUOTBwZVQzaWUxaUpQejhpQkJlakNHOTZxYnhwR3ozY2FTeHF6bUppX0w2Nms5OG8xZDBtU19pTzlvMFh0X1ZOYTg?oc=5",
-      "link_checked": true,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
-    },
-    {
-      "id": "d621595fd680",
-      "category": "家私",
-      "merchant": "Ashley Furniture",
-      "title": "Ashley Furniture黑色星期五预热优惠",
-      "offer": "最高可享50%折扣",
-      "conditions": "需使用优惠券",
-      "valid_until": null,
-      "travel_period": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUFCWFlXekZVNlVETlF1U050aXV0WWVKNzNoNGsybmpJSEZleURzX0pxMFc4VGloQ1Q2R3ctckxxdXV5emh0ZWlwNHJrQ2M5ZVRZRk9vSVJUQXAtbTMzVjA1T1E4bFFRUmRKc0V3WGVnNktvV0UtZzBYd3B1b1M4VGg4MVplUEg3MjBnNkVOMA?oc=5",
-      "link_checked": true,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
-    },
-    {
-      "id": "d2c85a581a05",
-      "category": "家私",
-      "merchant": "IKEA Malaysia",
-      "title": "IKEA与Xbox联名YXSTABY电竞家具系列",
-      "offer": "售价从RM59起",
-      "conditions": "",
-      "valid_until": null,
-      "travel_period": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmpvU3NoVUR3OTg3TU5mRWxuZk50ZFpLTGxaZVJNY015SnIwRWhuSXdDb1dKaDd4dVVuRWpBMHdpVlRuMGt6ek92TzZ4eWgwS092Qi1GcVNXZjJvX1ZLX2VTRlkzeEpST0lTSG55QzNkNkd4VWg3UmJKcGJQUEQtcDVCT0M2RExna0ZLdS10YlRMYTB0TTBmbg?oc=5",
-      "link_checked": true,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
     },
     {
       "id": "98d15c6b8da3",
@@ -184,32 +170,18 @@
       "last_seen": "2026-12-04"
     },
     {
-      "id": "fd153735d98b",
-      "category": "机票",
-      "merchant": "Ethiopian Airlines",
-      "title": "埃塞俄比亚航空黑色星期五早鸟优惠",
-      "offer": "机票 10% 折扣",
-      "conditions": "黑色星期五促销",
+      "id": "7c0488550f7a",
+      "category": "家私",
+      "merchant": "马来西亚政府",
+      "title": "全国高速公路过路费折扣",
+      "offer": "全国过路费享有50%折扣",
+      "conditions": "为期两天，针对屠妖节前夕",
       "valid_until": null,
       "travel_period": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFFuNXVvazdFWnVVeDN3LWdXcWdYTGdWbWVKOFZFbkw4VlMxLVJXYWd5RmdiWjVCSHlKUUpWSUExQVZwVlRPVzZ4N1o5TEI2SXF0ZHdiZFZldGR6WEVZM0xRaFZONnduRVJUQ2EwWVk0TDNxcFVJVl92Ymk1bEZMaWhlWTlzN25qQ1FFM3hIQXZ0eUJjREh2emQxaktySHdrYTEwRmRwS1AzUFp5bTRWMkh3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVcXk1QTFhdDlWZ3llRGJ4cGlteUNOb1IzSnd3UjBWZGVUNkpnLWxCU3JJOWlWUTdnbTh0MGFaT0pNYVU0ZXAwbGlZU3RYWGtFVHhrNGJRaE1lMDBVNnduZ3AzVEtBaVZlX29zb1d1ekxDTzFxUU5ncg?oc=5",
       "link_checked": true,
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-13"
-    },
-    {
-      "id": "e0cffc98944b",
-      "category": "机票",
-      "merchant": "Trip.com",
-      "title": "Trip.com 澳大利亚航线与酒店优惠",
-      "offer": "机票与酒店特价优惠",
-      "conditions": "仅限澳大利亚相关产品",
-      "valid_until": null,
-      "travel_period": "",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObkhGazdWTjRnN3ZRVzN5TmpTV3k0UXpvRVQyT3N3Q0dmYVBPaV8teC1rZGhYS1ZoQkMwejFUUEdrZUpKU3o2N1dYbk1ubTNKQ1M1RGNBUzdBSDQ3TXUwaHVWYm1nZEZmYnk2M3FTOEhSX09qaTJwVXpucVd6aHBQVk9NM0FNVWp0bWwwYk81azNfVThSd0o5NGZtYzlnX1Jfb1MzTWowcFhULWVyYWpJV1E1SC1kYXNoNTZROWlDcWZ2aXFjelh3SkV3QkRBelVYTzBJRUFTbWU?oc=5",
-      "link_checked": true,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "77ef18c5b606",
@@ -394,18 +366,18 @@
       "last_seen": "2026-12-04"
     },
     {
-      "id": "697622d5faef",
-      "category": "酒店旅游",
-      "merchant": "SAYS",
-      "title": "马来西亚乐龄人士年终优惠与折扣",
-      "offer": "提供多项针对乐龄人士的年终折扣与优惠",
-      "conditions": "仅限乐龄人士",
+      "id": "eaea92bd6a82",
+      "category": "电子产品",
+      "merchant": "HONOR",
+      "title": "HONOR Magic9 Pro Max 全国发售与 Sunway Pyramid 新店开幕",
+      "offer": "HONOR Magic9 Pro Max 全国发售",
+      "conditions": "配合 Sunway Pyramid Alpha 体验店开幕",
       "valid_until": null,
       "travel_period": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkFiNllPM3ZPdXltelpvc19vR0VIaXNrWEZiYTBWLVRnVktscEtqdG5DYXl0QW05TVYwUHhORGdYelBvdTEzdWk5MnB1cUFpZGc1ekFlZ1A4d3lfRXpYNjZmblZwODJna21EZVFEek5kaXpHblVwbDBYc19yS1pzRkhfUjhmNHdI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdEY0aUtNWm9BVDNPSlB5dUI2ZzBRUk9GWFpJemdnOXh1QndDOTAzanZ0N0c4YXgtaElhY3NWTG9sbVZxb19XTC1MaTdJYkdUem0wRG16TWlSampPejE3ZVF6Zzh2VVdKMkdvemRLVjJXRjRabEZnbWNmNGxvRFRfNzZGVHZVOV9CNVJlbFczSlRJNWQ2dUt5VUZkM19SU2lJS3QxakFQRkpNNFhmOWhvQVRpMmd0WVFqall5Vkl0Q1UwekdZdXlwSFI3RzhHSUNKSjhwSUtsZkpUci1lbHc?oc=5",
       "link_checked": true,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "7e20e5645508",
@@ -420,20 +392,6 @@
       "link_checked": true,
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-19"
-    },
-    {
-      "id": "bc5ffca5aaf9",
-      "category": "酒店旅游",
-      "merchant": "Trip.com",
-      "title": "Trip.com 11月大型促销活动",
-      "offer": "机票、酒店及其他旅游产品优惠",
-      "conditions": "",
-      "valid_until": null,
-      "travel_period": "",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObkhGazdWTjRnN3ZRVzN5TmpTV3k0UXpvRVQyT3N3Q0dmYVBPaV8teC1rZGhYS1ZoQkMwejFUUEdrZUpKU3o2N1dYbk1ubTNKQ1M1RGNBUzdBSDQ3TXUwaHVWYm1nZEZmYnk2M3FTOEhSX09qaTJwVXpucVd6aHBQVk9NM0FNVWp0bWwwYk81azNfVThSd0o5NGZtYzlnX1Jfb1MzTWowcFhULWVyYWpJV1E1SC1kYXNoNTZROWlDcWZ2aXFjelh3SkV3QkRBelVYTzBJRUFTbWU?oc=5",
-      "link_checked": true,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
     },
     {
       "id": "22f7774a8de1",
@@ -686,6 +644,20 @@
       "link_checked": true,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04"
+    },
+    {
+      "id": "3c9508ef6b38",
+      "category": "酒店旅游",
+      "merchant": "JW Marriott Johor Bahru",
+      "title": "新山 JW 万豪酒店开业优惠",
+      "offer": "每晚房价 169 美元起",
+      "conditions": "",
+      "valid_until": null,
+      "travel_period": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3ZLUUppMmVEc2pfRXpIb2NvVjlGMkdZXzhUWlU1VGlsUGprYXo1TUVvbFpjb3prRjlHVnB4eXRhYi14blFaRjRGVnNjSmVOTXEyOXBJejFJM3B4UXM3NGQ5dDVvYS10VG85RER0MzE5TjJXLXNNZk4zU1VhTHc2VmJkcEg0djY4d2hXRWpreFlocDhNN1VSdDJ0OEh3YzRYX0ZMQzhuazQtLXVtLVE?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     }
   ]
 }
