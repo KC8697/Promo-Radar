@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-16T19:16+08:00",
+  "updated_at": "2026-12-19T12:16+08:00",
   "deals": [
-    {
-      "id": "c201bf49c287",
-      "category": "机票",
-      "merchant": "Lufthansa",
-      "title": "韩亚航空会员可免费匹配汉莎航空会籍",
-      "offer": "免费会籍匹配",
-      "conditions": "仅限韩亚航空俱乐部会员",
-      "valid_until": "2026-12-16",
-      "travel_period": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV1FBU0ZQOWFGZTFCTkYxSVdSN2dmbURMWnBpUEI2QkV4bFlpUzVSUDROQWJZejgyNHZ0aDB6NzR1V1ViSEY3MTRaYUpINzF5SWJ0N0dpYm15ZVZHcXplaGpfaUNNdndISDJBdjVpdmd5dkVYOFN1OEFvb18tSWpkTzZYRW1DRGdWTHJCYkt0ZDhPaGNGdVYtZHlMVTZyRExjLWptN0hkVHotbWpPd1l0R0dsU2M4MTU2MVF2NzZhcw?oc=5",
-      "link_checked": true,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
-    },
     {
       "id": "0023158257bc",
       "category": "机票",
@@ -28,6 +14,20 @@
       "link_checked": true,
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13"
+    },
+    {
+      "id": "0c634c0dbcf4",
+      "category": "机票",
+      "merchant": "Turkish Airlines",
+      "title": "Turkish Airlines 经济舱奖励机票 7 折优惠",
+      "offer": "Miles&Smiles 计划兑换往返 100 多个目的地的经济舱奖励机票可享 30% 折扣",
+      "conditions": "需在 2026 年 12 月 28 日前预订",
+      "valid_until": "2026-12-28",
+      "travel_period": "2026-12-14 至 2027-04-30",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcEUxY1dERXZpQW5GRzZnZ3NLZmVyYkJYUHVpSnpzdllTa0pXaVBUWXhNUVN5RlZXcDIxeHNnTWNtUXhfbUtDRjRiYVNnQW0tY0FocksyRGpQWU5wamJCSGNBc3lJbENGSjZYMnZsZ0t3dzVqSmttcXVlY1AwdlpiaWVhR2pDX2pveUVoRm94Q3J1Qy0wdERRdWpOOS1CSVpIT3JoaVJORG12WFBDYmJFSUhic0haYnFlbDhqejBreXRPcVZpb1dramxITG93T0N1ZGJRb283M0JLQXlfeDhDNXBpLWw4bVl5?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "id": "17c972b09596",
@@ -70,6 +70,48 @@
       "link_checked": true,
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
+    },
+    {
+      "id": "3f9dc9b6f907",
+      "category": "酒店旅游",
+      "merchant": "LoyaltyLobby",
+      "title": "2026年12月精选酒店促销活动",
+      "offer": "提供多项酒店预订优惠",
+      "conditions": "视具体酒店条款而定",
+      "valid_until": "2026-12-31",
+      "travel_period": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVTVJuZmRoSmwzdGVXUWhMamluN2xoWUNaVHl3TnRheXVZWE1vUkYxRkRPd2E4MHFXSGhYSGpBQkU5eDcxa2dOb0ZlUnk2MVB5Nm14RXJhSHZVek9DMlNOdW0xbU5hQk5ERlpGeUUyaUV4MkVHWXlkeEJtTQ?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "id": "948bdebcfe06",
+      "category": "酒店旅游",
+      "merchant": "Best Western, Choice, GHA, Hyatt, Radisson & Wyndham",
+      "title": "多家国际连锁酒店12月促销更新",
+      "offer": "提供多项酒店住宿优惠",
+      "conditions": "需查看各品牌具体条款",
+      "valid_until": "2026-12-31",
+      "travel_period": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMFUzM1VmWFhIeDhhTHgtck1DZlRIWTFPbXNEcFhmNVA1b002a2ttTGtWTUdoRjMxYXpuT0NYMHpOOWlCWUEtdU5sRXl3U1pHYlR3YzZlWXRETC1sNWduWnFCZE4tT0cxbUJHYWlKdmE1UG9oUlNGbmpjUF90cU05S1p6U3I3Tk1TRFYzS293N1V2V0hhdGRIMDhCRHBXdTRHQjljTU40Q3g0a2NZbHV2WmZMY1hmc0k?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "id": "ea13f6f91e3f",
+      "category": "酒店旅游",
+      "merchant": "TNB Electron",
+      "title": "TNB Electron充电服务优惠",
+      "offer": "充电费享15%折扣",
+      "conditions": "仅限活动期间",
+      "valid_until": "2027-01-01",
+      "travel_period": "2026-12-18至2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVJZMWQ0bmdpT1NsSm1MSkpZdmM2dzUzeWwwcTdJNVJxNHRBeUFkdzlibkNZMWI5NU55N1B3d3ZZQWhzZmNLbDR1SGw2Q05ZR244NndVR0pHOExHY2lLbmlrSzRBWnpSa21GMWJuZHJDZTE1ek91TU9scWdqS1JnSzBfYjIyZ014Z0dQdjQ1RWlVX0k4?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "id": "072b53ff1802",
@@ -170,20 +212,6 @@
       "last_seen": "2026-12-16"
     },
     {
-      "id": "e812c277ae03",
-      "category": "机票",
-      "merchant": "新加坡航空",
-      "title": "新加坡航空黑五促销活动",
-      "offer": "特价机票优惠",
-      "conditions": "从新加坡出发",
-      "valid_until": null,
-      "travel_period": "",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdDdFLUJaZ09WMG9ZMUgtbGFhV2FtWHlWX09JUXJNUktpVnQwZlVWcFhBSS1yV1RRWlJfd1NsVTNyb3pFSmxJZWFqQ1NHb2ZyUlREMDM1R3NMN3lnbHBuUUdwYVE0Uy1UNjRrM2YydlVoaGhMTV9JcnBSYkZBa0luZWV1MHdMX2dzUFBrRlRKLXlYbUFXekphMmJOVFlmWGlEVE0yVU5zYTl2djk5Z1Z3R1VvMmdZZkVMNU9QYVp5SHVJb3NiZ0VueTRVaXZKX0ZPcHJPLVhzRjBaOFdINENqR3hrZWkwb2ZsQk1IcnBlY3FGdXJUUFQ3b01Lb1N6S19aMUlv?oc=5",
-      "link_checked": true,
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
-    },
-    {
       "id": "10648849b43e",
       "category": "机票",
       "merchant": "AirAsia",
@@ -282,6 +310,20 @@
       "last_seen": "2026-12-16"
     },
     {
+      "id": "2e678f342f6d",
+      "category": "机票",
+      "merchant": "新加坡航空",
+      "title": "新加坡航空年终促销，飞往 36 个目的地",
+      "offer": "机票价格 188 新元起",
+      "conditions": "",
+      "valid_until": null,
+      "travel_period": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbmw2VHRwRldyVklUQngzWG4yb0FSZ3RHb2NsbUUzZzR4QmZsbnpwUHZwNDlKMDBqdjk1dzVBSzhFLUxvenNNOW1QNmRBbE14NFRfTWE3UUxuUDc4ZWhENVlIZFBEY3llOTVCLWhxYkFBRjBVZFE2aXN4YXR1STRWR2ZMRVdtNUdyNzVRQjlCZE44X2g4VFZDaGNMc3B4Q3pLd0Vhbkw2X2E1OWc?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
       "id": "a6e54999b6a9",
       "category": "电子产品",
       "merchant": "HONOR",
@@ -343,13 +385,13 @@
       "merchant": "Huawei",
       "title": "Huawei Pura X Max 预订优惠",
       "offer": "RM1,000 回扣",
-      "conditions": "需进行预订",
+      "conditions": "仅限预订",
       "valid_until": null,
       "travel_period": "",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVY4OGh2U3d2VUJzTWsySHpwM1F6dW9wMmhqZDQwNWU3Y0pTdDZCVGtFVnJzZk51SGRSaF9VbU5QV0dsRWlzOVJhRlRaSWdTYmNkSW9JWHFkU2xnMjBpNEdUVTR3M2ptWnFTdFVwWFJiOHFHS3FyNmFNeHNIelE4emVzOWVmX2FGWVlJcGhFTVdIZmlZ?oc=5",
       "link_checked": true,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "b88abe12bc58",
@@ -364,48 +406,6 @@
       "link_checked": true,
       "first_seen": "2026-11-22",
       "last_seen": "2026-11-28"
-    },
-    {
-      "id": "f5956eedd96d",
-      "category": "酒店旅游",
-      "merchant": "OZO Hotels",
-      "title": "OZO Hotels 泰国与马来西亚节日促销",
-      "offer": "提供节日主题的住宿体验与优惠",
-      "conditions": "",
-      "valid_until": null,
-      "travel_period": "节日期间",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRU1sYUJFVVd1ZnZFQ2F3d04zNElnRUFUbzhjQjRkODZuX1EwOXZwZlRaWGhialExemRrYlNSalVtUWljOE5mLXF5NW1tV1V4TGdUaTJ6anJqWmZkdkYwS2dXVzBhTUV6dEpTQmZ3Vkh1S0h5LTB1M2xzenF5TnVibE0wTjFORS1USVc3M2dwbzZIQWhhSjJERDZoVk84UmJaMmt1UkttMmtBNlNqcVVWYlN0a0FkTGp4?oc=5",
-      "link_checked": true,
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
-    },
-    {
-      "id": "046161ccb014",
-      "category": "酒店旅游",
-      "merchant": "Kimpton Naluria Kuala Lumpur",
-      "title": "Kimpton Naluria 吉隆坡年终住宿优惠",
-      "offer": "提供年终城市度假住宿配套",
-      "conditions": "",
-      "valid_until": null,
-      "travel_period": "年终期间",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGdpemlGdVdIcHpNaGdnRDIyRlJTNkl1aEhnWUsyTkJQRGVFeW5QQ1BQYnNqWWozUFQxWlB0T01YY2hiWXp5bGozYjNIaUxlb0h0MDhsQkNyTlpSeTZQeEZVNlUzV3ZURDkwV3pwNkhyTWxXUW5QYVBUMDE2d3hIamY5eFF4QjBEZ2FqSE4xZVVkRmJudUp5RDJLSkh6T3dwN1h2RmQyU3E3SEtZSno4Um5sd05TdG9nR3VZ0gHAAUFVX3lxTE9GeWtGNGVjU1FxTV9sbFBiZlhXYTV0OURuTGRqeF81OXZVRTd2aG5mZkwxRnRnb3kzd3RIaml6Y3BUREtNQk1fMXpGRTJQbVNWem1RMUkyaVdBY191c1phQ1p0R1JyU2pEVE5sU3JXVDVvT2lBd0lHSFdaZGh5eTdaTUJPcndjSW8wZDZZa0tWUkw1bGs3eXIzMEttLWI1LVdXemlNcjFxLTJYOXgwaE9sZ093bGtCbU1xUjRYZ2Jndw?oc=5",
-      "link_checked": true,
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
-    },
-    {
-      "id": "5dabd74163f5",
-      "category": "酒店旅游",
-      "merchant": "Radisson Hotel Chateau de Bangkok",
-      "title": "曼谷 Radisson Hotel 节日优惠",
-      "offer": "推出节日期间的特别住宿优惠",
-      "conditions": "",
-      "valid_until": null,
-      "travel_period": "节日期间",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONnZfOEdNZU55ellRa2hEVHFFcmh6bFdZcnpoUE9Idk9UdlJxM21GSzRYU2pqanVBNXA2em5tM0pMOTRLOHA0aHN2T3lTYlZIZlFfdHI0bzB4b3FIVXlLaEV4Qng1UTRQZF85NGpwR2pSTE1PWjByalY5VF80SlNyemlBZzh1SVA2eXhMaVloSEpFQ1h6?oc=5",
-      "link_checked": true,
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
     },
     {
       "id": "39f949ed5524",
@@ -524,14 +524,28 @@
       "category": "酒店旅游",
       "merchant": "Foodpanda and Agoda",
       "title": "Foodpanda与Agoda合作推出pandapro旅游优惠",
-      "offer": "pandapro会员可享受亚洲各地的旅游优惠",
+      "offer": "pandapro会员可享受亚洲地区的旅游优惠",
       "conditions": "需为pandapro会员",
       "valid_until": null,
       "travel_period": "",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRXJ2MGdqOGlxNi1CMXBUM3AxemhVSDJuZURUSExTV0lGYlRFZHhBQTM2UnFobkREdzRUSzliUm40UVFieWRnZlpfX3BfVC1YR0Fhdkw0Tm9IMGY3eG9KYS1pSW1sc2EtN1RPWTFpZlFkdVFqQVl6N1dNbTZPOE13QjAzZGlGTk53b3ZQRUhTc0M0ZGtaSkZsbHpvTUpjdGUwTEVDZ3pDUEVaT21DcjZValRtMG5oOE9IV1Z4UXQ0RXVCTmc?oc=5",
       "link_checked": true,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-19"
+    },
+    {
+      "id": "de339be32625",
+      "category": "酒店旅游",
+      "merchant": "Hilton Honours",
+      "title": "Hilton Honours推出2027年奖励积分促销",
+      "offer": "入住可获得额外奖励积分",
+      "conditions": "需注册Hilton Honours会员",
+      "valid_until": null,
+      "travel_period": "2027年",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQzRBYkQ3cjNhMGFORW5nWk93UGcxeDBlcVdPdWh5M3RGMmRuWXRjdHVIWTl2VEtxMm8yRWpfTmU1Rm1GWjVhdnFWZ0kxVVlrMUJwQVVjMk1EZ21ldXVyU3pyX3pnZlBXWXNQdlNzZThrY3R6b0IzWnhBVEF6aDd3WU10S09FdFY4MGpPOXNR?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     }
   ]
 }
