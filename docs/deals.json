@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:51+08:00",
+  "updated_at": "2026-12-25T12:58+08:00",
   "deals": [
     {
       "id": "0023158257bc",
@@ -216,14 +216,42 @@
       "category": "家私",
       "merchant": "Article",
       "title": "Article 家具节日促销",
-      "offer": "现代风格家具最高 60% 折扣",
-      "conditions": "",
+      "offer": "最高 60% 折扣",
+      "conditions": "适用于现代风格家具",
       "valid_until": null,
       "travel_period": "",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORVFaUlU5YWppUnYzbi1mQXN5WENka0NzNmEyY3R2dHlrTGhtYzRVY1FsOEp2Q2xDc0Uyeko4REdUN3BrcVE2YnpSM0Y0U3VocFJtMWdrTEZkb0xETGM5bE9RZFFUam9ZZlRTcU5UZW8zaUtxdUtEOUNUcHlxdVIzVHhXZ0Zod05qTHV2WA?oc=5",
       "link_checked": true,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "b8b2b9c548db",
+      "category": "家私",
+      "merchant": "Big Bad Wolf",
+      "title": "Big Bad Wolf 马来西亚大型书展促销",
+      "offer": "大型书展优惠",
+      "conditions": "",
+      "valid_until": null,
+      "travel_period": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObGlJRUI5amd6WEFJS3RVY05lbDZJTExwMU1LZEhzSjBiZWlQR2VfRFJkQzlicmdQVnBIcy1URENwdndhX1RBczV2V0wxSWVuLWVmX3l0ZHlNel8tdC14NjlwSzRmWlpFOVlLNWNheW9sVVByeUpQNjZleGRPY0dlLVJIQmlyMDZiR25Db2ZnblNKSnJ5UmRWN1hyWTVGLUc4UFlTYUQxMW5idzFnZC1TNm5WdWV4N1FfdWh4OHM2TmdCQ2M2WXpDYnZza0lKQ2M1X0HSAcQBQVVfeXFMTm4yS3hwaEprRmt6UVF0MTlJZ00yZ0dIT3Z5N0ptSFVpSWdxVUxYeUZadnlSUS1aRmYzU0hPaFg5ZVRFZm9JbFBOcXZ0QzU1eTExaVp4RjJBN2k1amNSWW0xd3B5VW5RYkNlWjBtTGhkMVlHWXFYWDRtZy1UcDVBSWZfVlZXR3ZybllLay1wSnpHSG9hNktUbUp4UDk5ZHlDR1N6MnlINl9CVE1xcjYtam5aaVBWd2JoMnNZaWFkeUQ3enJiTQ?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "01c56f7cda20",
+      "category": "家私",
+      "merchant": "IKEA",
+      "title": "IKEA 精选商品优惠",
+      "offer": "最高 50% 折扣",
+      "conditions": "仅限特定九项优惠",
+      "valid_until": null,
+      "travel_period": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlVYVE5odTRBeE52YnBYTGtFU0xvUXBOTzkwUkdLSDhhbG04RUJVTXRKWVBmVjRqd01zNTRLT1ZmUlJnRWw0UlFHSXoyOXozTlU2ZlppaXBSVHdhT1dfdG1OTm9vWWZvblpOLUExaThGdDhjRTQ1NFdXZkJFd0ZsR3hFdVRkWlpmZUxfQ1RGcjA?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
     },
     {
       "id": "23d391a2320c",
@@ -294,6 +322,20 @@
       "link_checked": true,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
+    },
+    {
+      "id": "bc1771b67f35",
+      "category": "机票",
+      "merchant": "Malaysia Airlines, Firefly",
+      "title": "马航与飞萤航空增加农历新年及开斋节航班",
+      "offer": "机票价格上限为 RM499",
+      "conditions": "适用于农历新年及开斋节期间的额外航班",
+      "valid_until": null,
+      "travel_period": "农历新年及开斋节期间",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZDllWDlzc0R5LUxzaUt2cTRicmZrdGFxdk9jMjJ4NUJhOHVnS0RPdlZnNDdMRzRHdVY3VVl0ZENUYWxPZzQ2X3p4WnV3Q3FsSVktdVZ3cmhsZ05iWTIxdlMzbzhGUzd0V1lrcm5jUzBOdGFUQy1VdUlzTEhzQ0xfa3lGMUxEZllrdEMzYlRwVHJYUXdNZ3BraHVrTHFxY1F0WmpJNVk0NDltSjEtanR4QWhR?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
     },
     {
       "id": "a6e54999b6a9",
@@ -440,14 +482,14 @@
       "category": "酒店旅游",
       "merchant": "Sheraton Hong Kong Hotel & Towers",
       "title": "香港喜来登酒店推出 Meet the Moment 会议优惠",
-      "offer": "提供会议设施升级及专属会议配套优惠",
-      "conditions": "适用于商务活动",
+      "offer": "提供会议设施升级及专属会议优惠",
+      "conditions": "",
       "valid_until": null,
       "travel_period": "",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNMFlRWHY0ak1wNlNlY0R3Ui1JRS1Pb2Y2SlJWZGM1TWlXaExsclNBMHE4eEx4dzBGSGdQNE5lX0dXdnZEYTZBeHFnTkFjbTZxSlM4QW9JWjY2QklhcVcyclk4bDFhTl8xMFI0VFlFLVA5eVdIQ2xpaEJpNDAwU0FfYkpycmhKT1IzNVZoNmtoa3hKSlFLU0NBWmR6SnVuSGVlUjQ4TnU1VzVtTWZhVnlaUzRLeC1fVEZ1NEF1aWtYLU5Tb0Nocm1lQUJVTkNfekh6el9mT3N2c09Welc2VkJObGhWSTBvaVNNRUpJa1ZORTM4SU83enExMUNRNnpYbDY5akp0TTV2UUYweS1jSkM2WEFldENWREpvRWNNTVVB?oc=5",
       "link_checked": true,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "59de857ada5e",
@@ -462,6 +504,20 @@
       "link_checked": true,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
+    },
+    {
+      "id": "7c8bf6e878f3",
+      "category": "酒店旅游",
+      "merchant": "Trip.com",
+      "title": "Trip.com 节礼日与新年旅游优惠",
+      "offer": "提供旅游配套折扣优惠",
+      "conditions": "主要针对澳大利亚旅游市场，马来西亚用户可查看适用性",
+      "valid_until": null,
+      "travel_period": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQU11aDZjb1puaE9NdjJmMi1ZSVk0Nkt3TW93dEVpaUJ0VjhBZGtwLUQ3RFlTMUtIOGQyUXFXenE0Wk5jS2JpX290bjBDbGd5NTliSTlhRVBORG5vaDVTUjRaR1E0eWNyOUgwVzl1dVZLUk5KNjlscm1UenhiUGRSWjU4dWUwVXhtdmQtQ2V2LWp4ZV9wTEZBeGNQdHhyNldLZzV6czBIcmJ6eWVwYnVrX3ZaMV9CMU01MS15aDFSOWhfWGQtUkUtSVdUYk84UEQxb2pGMWRNaWF6bHcwVkNjdw?oc=5",
+      "link_checked": true,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
     }
   ]
 }
